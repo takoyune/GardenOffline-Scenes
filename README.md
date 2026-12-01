@@ -17,3 +17,14 @@ The official game's BestHTTP folder (`%USERPROFILE%\AppData\LocalLow\KMS\マブ�
 3. Check if any of your `{sceneId}.bin` files are listed in [MISSING_SCENES.md](MISSING_SCENES.md) (`40*` and `50*`).
 4. Fork this repository, copy those `{sceneId}.bin` file(s) into `scenes/`, and open a **Pull Request**.
    - **Never** upload `Cookies\`, `.mlgg_session.json`, `.env`, or `private_save.json` — only `{sceneId}.bin` files!
+
+---
+
+## Panduan Bahasa Indonesia
+
+- **Di mana file ini disimpan:** Pemain tidak perlu download repo ini secara manual karena `GardenOffline` otomatis mengunduh file `.bin` yang kurang ke `<GameFolder>\cache\episode_scenes\`. Jika download manual, salin isi folder `scenes/` ke `<GameFolder>\cache\episode_scenes\`.
+- **Cara ikut menyumbang file `.bin`:**
+  1. Baca episode di game resmi, lalu jalankan `Play_GardenOffline.bat` sekali (atau jalankan `python import_besthttp_scenes.py`).
+  2. File otomatis diekstrak menjadi `<GameFolder>\cache\episode_scenes\{sceneId}.bin` (karena folder cache BestHTTP aslinya masih berupa file hash `content.cache`).
+  3. Cek [MISSING_SCENES.md](MISSING_SCENES.md), fork repo ini, masukkan file `{sceneId}.bin` ke `scenes/`, lalu buat **Pull Request** *(jangan pernah upload `Cookies\`, `.mlgg_session.json`, atau `private_save.json`)*.
+
