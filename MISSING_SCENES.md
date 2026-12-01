@@ -1,13 +1,13 @@
-# Missing Episode Scene .bin Files (Not Downloaded)
+﻿# Missing Episode Scene .bin Files (Not Downloaded)
 
 - **Client / MasterData:** 1.0.76 (20261201)
-- **Cache Directory:** D:\Visual Novel\Muv Lov\cache\episode_scenes\
+- **Cache Directory:** <GameFolder>\cache\episode_scenes\
 - **Missing Count:** 298 (of 1275 total in SceneMaster)
 
 ## Where to Get & Place .bin Files
 - **From your real account:** Unlock the matching Memory (40*) or Special Memory (50*) on your real account, then re-run the scene cache downloader.
 - **From another player cache:** If someone has read the episode in-game, their downloaded .bin cache is in %USERPROFILE%\AppData\LocalLow\KMS\マブラヴ・ガールズガーデン\com.Tivadar.Best.HTTP.v3\LocalCache\Content\ (or cache\episode_scenes\ if they used PrivateServer).
-- **Where to put them:** Copy the exact {sceneId}.bin file into D:\Visual Novel\Muv Lov\cache\episode_scenes\.
+- **Where to put them:** Copy the exact {sceneId}.bin file into <GameFolder>\cache\episode_scenes\.
 
 ## Prefix 40* — Memory Episodes (182 files)
 
@@ -316,3 +316,4 @@
 | 50006001.bin | 500060 | Mellow Days | Peaceful Days | 1 | Obtain matching Special Memory on real account (banner/pack/exchange) or copy .bin |
 | 50006101.bin | 500061 | First Contact | Why Isn't It Working?! | 1 | Obtain matching Special Memory on real account (banner/pack/exchange) or copy .bin (MemoryMasterId 10024) |
 | 50006102.bin | 500061 | First Contact | Why Isn't It Working?! | 2 (18+) | Obtain matching Special Memory on real account (banner/pack/exchange) or copy .bin (MemoryMasterId 10024) |
+
