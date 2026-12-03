@@ -2,14 +2,14 @@
 
 - **Client / MasterData:** 1.0.76 (20261201)
 - **Cache Directory:** <GameFolder>\cache\episode_scenes\
-- **Missing Count:** 298 (of 1275 total in SceneMaster)
+- **Missing Count:** 274 (of 1275 total in SceneMaster)
 
 ## Where to Get & Place .bin Files
 - **From your real account:** Unlock the matching Memory (40*) or Special Memory (50*) on your real account, then re-run the scene cache downloader.
 - **From another player cache:** If someone has read the episode in-game, their downloaded .bin cache is in %USERPROFILE%\AppData\LocalLow\KMS\マブラヴ・ガールズガーデン\com.Tivadar.Best.HTTP.v3\LocalCache\Content\ (or cache\episode_scenes\ if they used PrivateServer).
 - **Where to put them:** Copy the exact {sceneId}.bin file into <GameFolder>\cache\episode_scenes\.
 
-## Prefix 40* — Memory Episodes (182 files)
+## Prefix 40* — Memory Episodes (158 files)
 
 | File | Episode ID | Memory / Group | Episode Title | Part | How to Get |
 |---|---:|---|---|---:|---|
@@ -53,16 +53,6 @@
 | 40002602.bin | 400026 | Rosie: Fantasy Sculptor | Fantasy Sculptor Rosie | 2 (18+) | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10021) |
 | 40002701.bin | 400027 | Dorothea: Noble Grace | Noblesse Oblige | 1 | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10022) |
 | 40002702.bin | 400027 | Dorothea: Noble Grace | Noblesse Oblige | 2 (18+) | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10022) |
-| 40003101.bin | 400031 | Julie: Reckless Tomboy | As a Leader! | 1 | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 2) |
-| 40003102.bin | 400031 | Julie: Reckless Tomboy | As a Leader! | 2 (18+) | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 2) |
-| 40003201.bin | 400032 | Laura: Pre-Class A's Big Sis | As a Sister | 1 | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 2) |
-| 40003202.bin | 400032 | Laura: Pre-Class A's Big Sis | As a Sister | 2 (18+) | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 2) |
-| 40003301.bin | 400033 | Shinka: Stoic Hard Worker | I Can Do It | 1 | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 2) |
-| 40003302.bin | 400033 | Shinka: Stoic Hard Worker | I Can Do It | 2 (18+) | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 2) |
-| 40003401.bin | 400034 | Noelle: Unstoppable Destroyer | My Secret | 1 | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 2) |
-| 40003402.bin | 400034 | Noelle: Unstoppable Destroyer | My Secret | 2 (18+) | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 2) |
-| 40003501.bin | 400035 | Lucie: Guard Dog Maid | Ideal Maid | 1 | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10023) |
-| 40003502.bin | 400035 | Lucie: Guard Dog Maid | Ideal Maid | 2 (18+) | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10023) |
 | 40003601.bin | 400036 | Lilly: Hero of Justice | What Heroes Need! | 1 | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10024) |
 | 40003602.bin | 400036 | Lilly: Hero of Justice | What Heroes Need! | 2 (18+) | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10024) |
 | 40003701.bin | 400037 | Jiang: Committee Strategist | Should Be, Want to Be | 1 | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10025) |
@@ -81,8 +71,6 @@
 | 40004302.bin | 400043 | Meiya: Fated Swordsmaiden | Memories We Seek | 2 (18+) | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10031) |
 | 40004401.bin | 400044 | Miki: Peerless Sharpshooter | Things We Can Do Together | 1 | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10032) |
 | 40004402.bin | 400044 | Miki: Peerless Sharpshooter | Things We Can Do Together | 2 (18+) | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10032) |
-| 40004501.bin | 400045 | Reivel: Noble Runway Model | Reivel's Temp Manager | 1 | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10033) |
-| 40004502.bin | 400045 | Reivel: Noble Runway Model | Reivel's Temp Manager | 2 (18+) | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10033) |
 | 40004601.bin | 400046 | Luna: Smart and Hungry | Our Big Diet Plan! | 1 | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10034) |
 | 40004602.bin | 400046 | Luna: Smart and Hungry | Our Big Diet Plan! | 2 (18+) | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10034) |
 | 40004701.bin | 400047 | Fee: Shy and Steamy | Special Feelings | 1 | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10035) |
@@ -95,8 +83,6 @@
 | 40005002.bin | 400050 | Kurara: Christmas Singer | Flickering Flame | 2 (18+) | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10038) |
 | 40005101.bin | 400051 | Lydia: Pure-Hearted Genius | Come | 1 | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10039) |
 | 40005102.bin | 400051 | Lydia: Pure-Hearted Genius | Come | 2 (18+) | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10039) |
-| 40005201.bin | 400052 | Rami: New Year's Lucky Charm | Campus Tour for Rami's Siblings | 1 | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10040) |
-| 40005202.bin | 400052 | Rami: New Year's Lucky Charm | Campus Tour for Rami's Siblings | 2 (18+) | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10040) |
 | 40005301.bin | 400053 | Chiyuru: New Year's Maze Expert | New Year's Mochi Party! | 1 | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10041) |
 | 40005302.bin | 400053 | Chiyuru: New Year's Maze Expert | New Year's Mochi Party! | 2 (18+) | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10041) |
 | 40005401.bin | 400054 | Julie: Snowy Mountain Girl | Mountain Fun | 1 | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10042) |
@@ -125,8 +111,6 @@
 | 40006602.bin | 400066 | Carina: Gyaru Vice Chair | Vice Chair Unmasked? | 2 (18+) | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10054) |
 | 40006701.bin | 400067 | Mao: Bumbling Chairwoman | Forgotten Words | 1 | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10055) |
 | 40006702.bin | 400067 | Mao: Bumbling Chairwoman | Forgotten Words | 2 (18+) | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10055) |
-| 40006801.bin | 400068 | Liu: Shy Casino Bunny | Gambling on Love | 1 | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10056) |
-| 40006802.bin | 400068 | Liu: Shy Casino Bunny | Gambling on Love | 2 (18+) | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10056) |
 | 40006901.bin | 400069 | Saya: Bunny in Heat | Lost Bunny | 1 | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10057) |
 | 40006902.bin | 400069 | Saya: Bunny in Heat | Lost Bunny | 2 (18+) | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10057) |
 | 40007001.bin | 400070 | Nadja: Dazzling Prodigy | With Dad | 1 | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10058) |
@@ -149,8 +133,6 @@
 | 40007902.bin | 400079 | Maia Yunagi [Slumbering Socialite] | Dancing Beside You | 2 (18+) | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10067) |
 | 40008001.bin | 400080 | Tatiana Drozdova [Wise Elder of Deep Insight] | Pamper Me, Will You? | 1 | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10068) |
 | 40008002.bin | 400080 | Tatiana Drozdova [Wise Elder of Deep Insight] | Pamper Me, Will You? | 2 (18+) | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10068) |
-| 40008101.bin | 400081 | Elena Pastelkova [Color-Sensing Mood Maker] | You, Who Truly Sees Me | 1 | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10069) |
-| 40008102.bin | 400081 | Elena Pastelkova [Color-Sensing Mood Maker] | You, Who Truly Sees Me | 2 (18+) | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10069) |
 | 40008201.bin | 400082 | Mao Taiga [Midsummer Chief Prefect] | Looking Through Eyes of Kindness | 1 | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10070) |
 | 40008202.bin | 400082 | Mao Taiga [Midsummer Chief Prefect] | Looking Through Eyes of Kindness | 2 (18+) | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10070) |
 | 40008401.bin | 400084 | Anis Bennett [Seaside Sweet Devil] | What I Treasure Most | 1 | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10072) |
@@ -159,8 +141,6 @@
 | 40008502.bin | 400085 | Uruu Hase [Summer-Hued Shy Girl] | Even on a Day Full of Mishaps | 2 (18+) | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10073) |
 | 40008601.bin | 400086 | Lydia Eldridge [Helping Stroll in Summer] | A Helping Stroll and Summer Spoils | 1 | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10074) |
 | 40008602.bin | 400086 | Lydia Eldridge [Helping Stroll in Summer] | A Helping Stroll and Summer Spoils | 2 (18+) | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10074) |
-| 40008701.bin | 400087 | Rosie Hughes [Bewitching Promo Girl] | Coffee and Memories... | 1 | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10075) |
-| 40008702.bin | 400087 | Rosie Hughes [Bewitching Promo Girl] | Coffee and Memories... | 2 (18+) | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10075) |
 | 40008801.bin | 400088 | Layla Jenkins [Savvy Angel Nurse] | The Business Circle I Envision | 1 | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10076) |
 | 40008802.bin | 400088 | Layla Jenkins [Savvy Angel Nurse] | The Business Circle I Envision | 2 (18+) | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10076) |
 | 40008901.bin | 400089 | Nanasa Narutaki [Rainbow Command Ruling the Skies] | To Win Together | 1 | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10077) |
@@ -171,8 +151,6 @@
 | 40009102.bin | 400091 | Chiyuru Tsukigase [Inquisitive Lore Flashing in the Sky] | A Glimpse of Tomorrow | 1 (18+) | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10079) |
 | 40009301.bin | 400093 | Rami Kuchiba [Indomitable Wings Soaring the Sky] | Good Luck Charm | 1 | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10081) |
 | 40009302.bin | 400093 | Rami Kuchiba [Indomitable Wings Soaring the Sky] | Good Luck Charm | 1 (18+) | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10081) |
-| 40009401.bin | 400094 | Nina & Gina Mishina [Twin-Winged Frontrunners] | This Moment Is Everything | 1 | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10082) |
-| 40009402.bin | 400094 | Nina & Gina Mishina [Twin-Winged Frontrunners] | This Moment Is Everything | 1 (18+) | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10082) |
 | 40009501.bin | 400095 | Olga & Nadja [Intertwined Mother-Daughter Bond] | A New Power | 1 | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10083) |
 | 40009502.bin | 400095 | Olga & Nadja [Intertwined Mother-Daughter Bond] | A New Power | 1 (18+) | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10083) |
 | 40009601.bin | 400096 | Meru Momozono [Feelings Walking Side-by-Side] | Wishing on the Night Sky | 1 | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10084) |
@@ -185,8 +163,6 @@
 | 40009902.bin | 400099 |  | Payback for the Oblivious Guy | 1 (18+) | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin |
 | 40010001.bin | 400100 |  | A Quiet Night, Clinking Glasses | 1 | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin |
 | 40010002.bin | 400100 |  | A Quiet Night, Clinking Glasses | 1 (18+) | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin |
-| 40011001.bin | 400101 | Fee Drese [Enthusiastic Executive Member] | What I Want to Do | 1 | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10089) |
-| 40011002.bin | 400101 | Fee Drese [Enthusiastic Executive Member] | What I Want to Do | 1 (18+) | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10089) |
 | 40012001.bin | 400102 | Evi Leenhardt [Ideal-Seeking Executive Member] | The Cost of Being Alone Together | 1 | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10090) |
 | 40012002.bin | 400102 | Evi Leenhardt [Ideal-Seeking Executive Member] | The Cost of Being Alone Together | 1 (18+) | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10090) |
 | 40013001.bin | 400103 | Olga Volkova [Loving Mother of the Steamy Hot Springs] | You Look Prettier Than Usual | 1 | Obtain matching Memory on real account (gacha/event/exchange) or copy .bin (MemoryMasterId 10091) |
